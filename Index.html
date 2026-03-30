@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himalay Mehta | Portfolio Expert</title>
+    <!-- Tailwind CSS for modern UI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-black text-blue-600 tracking-tighter italic">Himalay.</div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a href="#about" class="hover:text-blue-600 font-medium transition-colors">About</a>
+                <a href="#offer" class="hover:text-blue-600 font-medium transition-colors">Service</a>
+                <a href="#contact" class="bg-blue-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-blue-700 transition-all">Hire Me</a>
+            </div>
+            <button id="mobile-btn" class="md:hidden text-3xl"><i class="ph ph-list"></i></button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden bg-white border-t p-6 flex flex-col gap-4 shadow-xl">
+            <a href="#about" class="py-2 font-medium">About</a>
+            <a href="#offer" class="py-2 font-medium">Service</a>
+            <a href="#contact" class="py-2 font-medium text-blue-600">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-40 pb-20 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <span class="bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full text-sm font-bold tracking-wide uppercase">Professional Web Developer</span>
+            <h1 class="text-5xl md:text-7xl font-black mt-8 leading-tight tracking-tight">
+                Hi, I'm <span class="text-blue-600">Himalay Mehta</span>
+            </h1>
+            <p class="text-xl text-slate-600 mt-6 max-w-2xl mx-auto leading-relaxed">
+                I help individuals and small businesses build a stunning online presence that converts visitors into customers.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#offer" class="px-10 py-5 bg-blue-600 text-white rounded-2xl font-bold text-lg hover:bg-blue-700 shadow-xl transition-all hover:-translate-y-1">Get Started Now</a>
+                <a href="#contact" class="px-10 py-5 bg-white text-slate-900 border-2 border-slate-200 rounded-2xl font-bold text-lg hover:border-blue-600 transition-all">Contact Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="bg-slate-100 rounded-[2rem] aspect-square flex items-center justify-center border-4 border-white shadow-2xl overflow-hidden">
+                <!-- Replace this icon with your real photo -->
+                <i class="ph ph-user-circle text-[200px] text-slate-300"></i>
+            </div>
+            <div>
+                <h2 class="text-4xl font-black mb-6">Building Digital Identities</h2>
+                <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                    Mera naam <strong>Himalay Mehta</strong> hai aur main ek Web Developer hoon. Aaj ke digital zamane mein har business ke paas ek professional portfolio hona chahiye.
+                </p>
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    Mera mission hai ki main aapko high-quality, professional aur mobile-responsive website provide karoon jo aapki branding ko ek naye level par le jaye.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="offer" class="py-24 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Exclusive Deal</h2>
+                <p class="text-slate-400 text-lg">Sabse sasta, sabse achha website package.</p>
+            </div>
+
+            <div class="max-w-xl mx-auto glass-card text-slate-900 rounded-[2.5rem] p-10 relative overflow-hidden border border-white/20">
+                <div class="absolute top-0 right-0 bg-blue-600 text-white px-6 py-2 rounded-bl-2xl font-bold">Best Value</div>
+                <h3 class="text-2xl font-bold mb-2">Portfolio Website Package</h3>
+                <div class="flex items-baseline gap-2 my-8">
+                    <span class="text-6xl font-black tracking-tighter">₹5,999</span>
+                    <span class="text-slate-500 text-lg font-medium">Lumpsum</span>
+                </div>
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i class="ph-bold ph-check text-blue-600"></i> Modern UI/UX Design
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i class="ph-bold ph-check text-blue-600"></i> Fully Mobile Responsive
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i class="ph-bold ph-check text-blue-600"></i> High Performance & Speed
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i class="ph-bold ph-check text-blue-600"></i> Contact Form Integration
+                    </li>
+                    <li class="flex items-center gap-3 font-medium text-slate-700">
+                        <i class="ph-bold ph-check text-blue-600"></i> Basic SEO Optimization
+                    </li>
+                </ul>
+                <a href="#contact" class="block w-full text-center py-5 bg-blue-600 text-white rounded-2xl font-black text-xl hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-500/20">Get My Website</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black mb-4">Start Your Project</h2>
+                <p class="text-slate-600">Niche details bharein, main aapse jald contact karunga.</p>
+            </div>
+
+            <!-- Formspree Integration Point -->
+            <form id="portfolioForm" class="grid gap-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <input type="text" name="name" required placeholder="Aapka Naam" class="w-full px-6 py-4 bg-slate-50 rounded-2xl border-2 border-slate-100 focus:border-blue-600 focus:bg-white outline-none transition-all font-medium">
+                    <input type="email" name="email" required placeholder="Aapka Email" class="w-full px-6 py-4 bg-slate-50 rounded-2xl border-2 border-slate-100 focus:border-blue-600 focus:bg-white outline-none transition-all font-medium">
+                </div>
+                <textarea name="message" required rows="5" placeholder="Project details (Optional)" class="w-full px-6 py-4 bg-slate-50 rounded-2xl border-2 border-slate-100 focus:border-blue-600 focus:bg-white outline-none transition-all font-medium resize-none"></textarea>
+                <button type="submit" id="submit-btn" class="w-full py-5 bg-slate-900 text-white rounded-2xl font-black text-xl hover:bg-black transition-all shadow-xl flex justify-center items-center gap-3">
+                    <i class="ph-bold ph-paper-plane-tilt"></i>
+                    <span>Send Inquiry</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-2xl font-black text-slate-300 mb-4 tracking-tighter">HM.</div>
+            <p class="text-slate-500 font-medium">© 2024 Himalay Mehta. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-10 left-1/2 -translate-x-1/2 bg-slate-900 text-white px-8 py-4 rounded-full shadow-2xl flex items-center gap-3 transition-all transform translate-y-32 opacity-0 z-[100]">
+        <i class="ph ph-check-circle text-green-400 text-2xl"></i>
+        <span class="font-bold">Message sent! I'll contact you soon.</span>
+    </div>
+
+    <script>
+        // Form Configuration
+        const FORMSPREE_URL = 'YOUR_FORMSPREE_ID_HERE'; // Apne Formspree id yahan daalein
+
+        // Navigation Menu
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.onclick = () => mobileMenu.classList.toggle('hidden');
+
+        // Form Handling
+        const form = document.getElementById('portfolioForm');
+        const btn = document.getElementById('submit-btn');
+        const toast = document.getElementById('toast');
+
+        form.onsubmit = async (e) => {
+            e.preventDefault();
+            
+            if (FORMSPREE_URL === 'YOUR_FORMSPREE_ID_HERE') {
+                alert("Pehle code mein apna Formspree ID daalein!");
+                return;
+            }
+
+            const btnText = btn.querySelector('span');
+            btnText.innerText = 'Sending...';
+            btn.disabled = true;
+
+            try {
+                const response = await fetch(`https://formspree.io/f/${FORMSPREE_URL}`, {
+                    method: 'POST',
+                    body: new FormData(form),
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    toast.classList.remove('translate-y-32', 'opacity-0');
+                    form.reset();
+                    setTimeout(() => toast.classList.add('translate-y-32', 'opacity-0'), 4000);
+                } else {
+                    alert("Submission error. Check your Formspree ID.");
+                }
+            } catch (err) {
+                alert("Network error. Try again.");
+            } finally {
+                btnText.innerText = 'Send Inquiry';
+                btn.disabled = false;
+            }
+        }
+    </script>
+</body>
+</html>
+
+              
